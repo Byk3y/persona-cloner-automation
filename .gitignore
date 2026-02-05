@@ -1,0 +1,8 @@
+.env
+inputs/
+outputs/
+.DS_Store
+__pycache__/
+*.pyc
+.agent/
+.gemini/
